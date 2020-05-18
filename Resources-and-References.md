@@ -1,1 +1,1 @@
-Test
+[CDC Flu Pandemic Resource Guide](https://www.cdc.gov/flu/pandemic-resources/pdf/2018-Influenza-Guidance.pdf)
