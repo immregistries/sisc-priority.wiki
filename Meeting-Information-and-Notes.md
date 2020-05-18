@@ -1,1 +1,1 @@
-5/19/2020 11:00a.m. CST-Noon CST
+# [5/19/2020](https://github.com/immregistries/sisc-priority/wiki/5-19-2020-Meeting-Agenda)
