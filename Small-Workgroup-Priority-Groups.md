@@ -1,27 +1,26 @@
 This page will allow for meeting contents and resource information in regards to the Small Workgroup-Priority Groups Team Information.
 
-Guidance Documentation Scope Options:
+# Guidance Documentation Scope Options:
 
-* Manual Priority Group List Creation
-## 1. Distribution Avenues of Vaccine
-## 2. Amount of Vaccine available for Administration
-## 3. Tier Determination
-## 4. Communication Strategies to Tiers
-## 5. Necessary Validation and Workflow
-## 6. Reminder Recall Use
+## * Manual Priority Group List Creation
+### ## 1. Distribution Avenues of Vaccine
+### ## 2. Amount of Vaccine available for Administration
+### ## 3. Tier Determination
+### ## 4. Communication Strategies to Tiers
+### ## 5. Necessary Validation and Workflow
+### ## 6. Reminder Recall Use
 
-* HL7 Priority Group Messaging Creation
-## 1. Query Messaging Response Review
-## 2. EHR Vendor Consumption of Message and Display to End User
-## 3. Batch upload of Patients that match a specific Tier to flag those patients
-## 4. Downloaded Batch list of Employees that match specific Tier criteria
-## 5. Reminder Recall Use
+## * HL7 Priority Group Messaging Creation
+### ## 1. Query Messaging Response Review
+### ## 2. EHR Vendor Consumption of Message and Display to End User
+### ## 3. Batch upload of Patients that match a specific Tier to flag those patients
+### ## 4. Downloaded Batch list of Employees that match specific Tier criteria
+### ## 5. Reminder Recall Use
 
-* Alternative Priority Group Messaging Creation
-## 
+### ## Alternative Priority Group Messaging Creation
 
-* Meeting Information and Notes:
+## * Meeting Information and Notes:
 
-* Resources and References:
+## * Resources and References:
 
 [CDC Flu Pandemic Resource Guide](https://www.cdc.gov/flu/pandemic-resources/pdf/2018-Influenza-Guidance.pdf)
