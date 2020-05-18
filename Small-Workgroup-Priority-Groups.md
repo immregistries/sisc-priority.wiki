@@ -17,7 +17,11 @@ This page will allow for meeting contents and resource information in regards to
 ### ## 4. Downloaded Batch list of Employees that match specific Tier criteria
 ### ## 5. Reminder Recall Use
 
-### ## Alternative Priority Group Messaging Creation
+## * Alternative Priority Group Messaging Creation
+### ## 1. Explore Employee Health Record Data Exports for setting up patients in Tiers
+### ## 2. Explore Other Government/State Connections in regards to Employment Verification for setting up patient Tiers and data Exports
+### ## 3. Explore NPI utilization in regards to setting up patient Tiers
+### ## 4. Explore Householding Exports for patient Tiers
 
 ## * Meeting Information and Notes:
 
