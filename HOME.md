@@ -23,7 +23,7 @@ This page will allow for meeting contents and resource information in regards to
 ### 3. Explore NPI utilization in regards to setting up patient Tiers
 ### 4. Explore Householding Exports for patient Tiers
 
-## * Meeting Information and Notes:
+## [Meeting Information and Notes](https://github.com/immregistries/sisc-priority/wiki/Meeting-Information-and-Notes)
 
 ## * Resources and References:
 
