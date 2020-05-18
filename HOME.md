@@ -25,6 +25,6 @@ This page will allow for meeting contents and resource information in regards to
 
 ## [Meeting Information and Notes](https://github.com/immregistries/sisc-priority/wiki/Meeting-Information-and-Notes)
 
-## * Resources and References:
+## [Resources and References](https://github.com/immregistries/sisc-priority/wiki/Resources-and-References)
 
 [CDC Flu Pandemic Resource Guide](https://www.cdc.gov/flu/pandemic-resources/pdf/2018-Influenza-Guidance.pdf)
