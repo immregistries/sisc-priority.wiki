@@ -3,6 +3,6 @@
 ## Use Case - A use case will have a name and describe at a high level the actors and description of a process of the use case as well as the expected outcome of the process. Similar to the example format below.
 
 * Case Name - Example
-* * Actors - Who is establishing the process or using the process.
-* * Description: Description of the process.
-* * Expected Outcome: Describes the expected output of the process.
+ * Actors - Who is establishing the process or using the process.
+ * Description: Description of the process.
+ * Expected Outcome: Describes the expected output of the process.
