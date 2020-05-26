@@ -27,4 +27,4 @@ This page will allow for meeting contents and resource information in regards to
 
 ## [Resources and References](https://github.com/immregistries/sisc-priority/wiki/Resources-and-References)
 
-## [Vocabulary](https://github.com/immregistries/sisc-priority/wiki/Vocabulary
+## [Vocabulary](https://github.com/immregistries/sisc-priority/wiki/Vocabulary)
