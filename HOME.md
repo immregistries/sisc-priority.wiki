@@ -26,3 +26,5 @@ This page will allow for meeting contents and resource information in regards to
 ## [Meeting Information and Notes](https://github.com/immregistries/sisc-priority/wiki/Meeting-Information-and-Notes)
 
 ## [Resources and References](https://github.com/immregistries/sisc-priority/wiki/Resources-and-References)
+
+## [Vocabulary](https://github.com/immregistries/sisc-priority/wiki/Vocabulary
