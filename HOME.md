@@ -29,4 +29,4 @@ This page will allow for meeting contents and resource information in regards to
 
 ## [Vocabulary](https://github.com/immregistries/sisc-priority/wiki/Vocabulary)
 
-[Use Cases](https://github.com/immregistries/sisc-priority/wiki/Use-Cases)
+## [Use Cases](https://github.com/immregistries/sisc-priority/wiki/Use-Cases)
