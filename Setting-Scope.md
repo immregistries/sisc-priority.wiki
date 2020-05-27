@@ -9,3 +9,5 @@ The same logic also applies when working with Use Cases. We need to think of rea
 The guidance can also be further nuanced to state sections such as "If this function is needed then then the solution will be..." Later either the entire guidance can be implemented or just identified sections that apply in this particular circumstance. 
 
 In short, the group should not get stuck on trying to determine exactly what is needed in the future. But rather focus on creating a set of tools the public health authorities can use to tackle different types of problems. 
+
+`Test`
