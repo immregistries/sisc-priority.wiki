@@ -13,4 +13,9 @@ In short, the group should not get stuck on trying to determine exactly what is 
 |  | Scope |   |
 | --- | --- | --- |
 | Scope Item | In/Out of Scope | Scope Comments/Description |
-| --- | --- | --- |
+| Send Associated Individual Priority Group With Vaccination Event to IIS | In Scope | Would allow IIS to Capture an Individuals Priority Group |
+| Send Associated Individual Priority Group before a Vaccination Event to IIS | ? | Allows IIS to know what Priority Group an Individual is in for Prioritization purposed and reminder recall |
+| Generic Guidance on Pandemic Event/Category/Priority Group/Tier Information | In Scope | Determine what needs to be captured and how to be able to communicate it via HL7 in a repeatable way not knowing the specifics in regards to the Event/Category/Priority Group/Tier Information |
+| What specific priority groups we should have | Out of scope | We should not settle this because we don't know.  The best way to approach this may be to provide Flu Pandemic Guidance as an example but the approach still needs to be generic enough that it can be reused in other Pandemic Events |
+| IIS Sends Priority Group out of their system to other systems via query messaging | Out of scope | Probably don't have time for this now, but it could be looked at later. |
+|Flat file/upload of patients from specific systems to identify patients as being in a specific Event/Category/Priority Group/Tier | Out of Scope | Other systems may be able to extract individuals out of their system identified in a specific Event/Category/Priority Group/Tier to be able to be uploaded to the IIS prior to vaccine administration so this would be known ahead of time. |
