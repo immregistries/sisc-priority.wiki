@@ -10,8 +10,7 @@ The guidance can also be further nuanced to state sections such as "If this func
 
 In short, the group should not get stuck on trying to determine exactly what is needed in the future. But rather focus on creating a set of tools the public health authorities can use to tackle different types of problems. 
 
-| Scope |
-| --- |
-
+|  | Scope |   |
+| --- | --- | --- |
 | Scope Item | In/Out of Scope | Scope Comments/Description |
 | --- | --- | --- |
