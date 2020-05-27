@@ -12,7 +12,6 @@ In short, the group should not get stuck on trying to determine exactly what is 
 
 |  | Scope |   |
 | --- | --- | --- |
-
 | Scope Item | In/Out of Scope | Scope Comments/Description |
 | Send Associated Individual Priority Group With Vaccination Event to IIS | In Scope | Would allow IIS to Capture an Individuals Priority Group |
 | Send Associated Individual Priority Group before a Vaccination Event to IIS | ? | Allows IIS to know what Priority Group an Individual is in for Prioritization purposed and reminder recall |
