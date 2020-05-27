@@ -6,6 +6,7 @@
 *  * Actors - Who is establishing the process or using the process.
 *  * Description - Description of the process.
 *  * Expected Outcome - Describes the expected output of the process.
+## Category - 
 ## Pandemic Event -
 ## Priority Group -
 ## Tier -
