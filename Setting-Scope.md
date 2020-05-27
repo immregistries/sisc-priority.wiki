@@ -12,5 +12,6 @@ In short, the group should not get stuck on trying to determine exactly what is 
 
 | Scope |
 | --- |
+
 | Scope Item | In/Out of Scope | Scope Comments/Description |
 | --- | --- | --- |
