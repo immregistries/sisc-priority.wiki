@@ -12,3 +12,5 @@
 ## Priority Group - Used to identify the highest priority population groups to receive vaccination if there is limited vaccine supply for any level of pandemic severity
 ## Tier - A population group to receive vaccination
 ## Severity Level -
+## Patient Level Capture vs Vaccination Level Capture -
+## Movement between groups during the Pandemic Event -
