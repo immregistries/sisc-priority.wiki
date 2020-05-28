@@ -10,5 +10,5 @@
 ## Pandemic Event -
 ## Category - 
 ## Priority Group -
-## Tier - A population group to receive vaccination if there is limited vaccine supply for any level of pandemic severity
+## Tier - A population group to receive vaccination
 ## Severity Level -
