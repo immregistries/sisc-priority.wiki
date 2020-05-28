@@ -14,3 +14,5 @@ Technical Resources and References
 
 [HL7 FHIR Group Specification](https://www.hl7.org/FHIR/group.html)
 
+[New Loinc Code Generation Request Form Information](https://loinc.org/submissions/request/)
+
