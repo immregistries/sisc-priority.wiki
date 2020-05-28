@@ -7,3 +7,5 @@ This page will allow for meeting contents and resource information in regards to
 ## [Vocabulary](https://github.com/immregistries/sisc-priority/wiki/Vocabulary)
 
 ## [Use Cases](https://github.com/immregistries/sisc-priority/wiki/Use-Cases)
+
+## [HL7 2.5.1 Release 1.5 VXU Messaging Information](https://github.com/immregistries/sisc-priority/wiki/HL7-2.5.1-Release-1.5-VXU-Messaging-Information)
