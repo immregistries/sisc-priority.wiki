@@ -29,3 +29,23 @@ EHR/EMR/Outside system specific needs:
 
 IIS Specific Needs:
 
+* Be able to identify specific distribution sites with specific patients identified within pandemic event/category/priority group/tier.
+* * Actors - IIS & Provider Site & Patients
+* * Description - There is a need to be able to identify distribution sites that contain perhaps specific patients that pertain to a specific pandemic event/category/priority group/tier.
+* * Expected Outcome - IIS should be able to identify the best points of distribution sites based on pandemic event/category/priority group/tier information for patients within the IIS and relationships that patient has or has had with specific providers in the past.
+
+* Be able to identify vaccines(vaccine level) administered by pandemic event/category/priority group/tier via reporting
+* * Actors - IIS & Provider Site
+* * Description - There is a need to be able to identify the vaccines that have been administered by pandemic event/category/priority group/tier and report accordingly in a timely fashion within 7 days of administration.
+* * Expected Outcome - IIS should be able to run reporting to identify vaccines administered by pandemic event/category/priority group/tier in a timely fashion.
+
+* Be able to identify vaccines(patient level) administered by pandemic event/category/priority group/tier via reporting
+* * Actors - IIS & Provider Site
+* * Description - There is a need to be able to identify the patient that have been administered by pandemic event/category/priority group/tier and report accordingly in a timely fashion within 7 days of administration.
+* * Expected Outcome - IIS should be able to run reporting to identify patients administered vaccines by pandemic event/category/priority group/tier in a timely fashion.
+
+* Be able to run reminder/recall reports for additional vaccine(series) based on pandemic event/category/priority group/tier.
+* * Actors - IIS & Provider Site
+* * Description - There is a need to be able to identify the patients who have been administered specific vaccines and fall within a specific pandemic event/category/priority group/tier so that in case of a reminder/recall needs to be generated for those patients who may need to receive an additional dose or a different vaccine that is more effective.
+* * Expected Outcome - IIS should be able to run reporting to identify patients administered vaccines by pandemic event/category/priority group/tier for reminder and recall of individuals administered a specific vaccine.
+
