@@ -2,7 +2,7 @@
 
 ## Agenda Item - Facilitator - Expected Outcome
 
-## 1. [Scope Decision Summary Information](https://github.com/immregistries/sisc-priority/wiki/Setting-Scope) - Jason Suchon - Informational
+## 1. [Initial Scope Statement](https://github.com/immregistries/sisc-priority/wiki/Initial-Scope-Statement) - Jason Suchon - Informational
 
 ## 2. Project Scope Discussion/Suggestions/Review - All - Decision
 
