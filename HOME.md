@@ -1,5 +1,7 @@
 This page will allow for meeting contents and resource information in regards to the Small Workgroup-Priority Groups Team Information.
 
+## [Priority Groups Background Information](https://github.com/immregistries/sisc-priority/wiki/Priority-Groups-Background-Information)
+
 ## [Initial Scope Statement](https://github.com/immregistries/sisc-priority/wiki/Initial-Scope-Statement)
 
 ## [Meeting Information and Notes](https://github.com/immregistries/sisc-priority/wiki/Meeting-Information-and-Notes)
