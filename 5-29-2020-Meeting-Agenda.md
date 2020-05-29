@@ -4,10 +4,14 @@
 
 ## 1. [Initial Scope Statement](https://github.com/immregistries/sisc-priority/wiki/Initial-Scope-Statement) - Jason Suchon - Informational
 
-## 2. Project Scope Discussion/Suggestions/Review - All - Decision
+## 2. [Background Information](https://github.com/immregistries/sisc-priority/wiki/Priority-Groups-Background-Information) - Jason - Informational
 
-## 3. Team Breakouts - All - Decision
+## 3. Team Breakouts Review/Input - All - Discussion
 
-### Divided into a Definitions Team which includes Jackie, Mary, Christine devoted to defining vocabulary and guidance in a generic manner that can be used with some examples to describe how to handle the vocabulary on the vocabulary page currently. - Delivering individual definitions to be brought back to the group for discussion.
+### -Definitions Team - Jackie/Christine/Mary
 
-### Divided into a HL7 Team which includes Nathan, Jason, Shannon and Jim devoted to researching and providing specific information on how to conduct messaging of the vocabulary through VXU messaging. - Reviewing specific ways that messaging can be conducted currently.
+###     - Individual Definitions to be reviewed and discussion and consensus on a formal definition.
+
+### -HL7 Team - Jim/Jason/Shannon/Nathan
+
+###     - Providing specific messaging information reviewed and discussion on use and next steps.
