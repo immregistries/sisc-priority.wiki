@@ -7,10 +7,19 @@
 *  * Description - Description of the process.
 *  * Expected Outcome - Describes the expected output of the process.
 
+Primary focus of what to capture.
 ## Pandemic Event -
-## Category - 
-## Priority Group - Used to identify the highest priority population groups to receive vaccination if there is limited vaccine supply for any level of pandemic severity
-## Tier - A population group to receive vaccination
-## Severity Level -
+## Population Group - 
+## Tier - 
+## Effective Date -
+
+## Priority Group - Still should be defined I think in purposes of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
+## Category Still - Still should be defined I think in purposed of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
+
+## Entity Relationship Diagram of some some sort perhaps to describe.
+
+Use Cases to Develop
 ## Patient Level Capture vs Vaccination Level Capture -
 ## Movement between groups during the Pandemic Event -
+## Patient being involved in Multiple Population Groups -
+## Additional Documentation that might be needed for end users capturing this information appropriately -
