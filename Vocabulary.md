@@ -8,10 +8,12 @@
 *  * Expected Outcome - Describes the expected output of the process.
 
 CDC Definitions:
-## Pandemic Event - 
+## Pandemic - The worldwide spread of a new disease.
 ## Population Group - People targeted for vaccination defined by occupation, age group, or risk level. 
 ## Tier - Across categories, vaccine will be allocated and administered according to tiers where all groups designated for vaccination within a tier have equal priority for vaccination. Groups within tiers vary depending on pandemic severity. 
 ## Category - Pandemic vaccination population groups are clustered into four broad categories (homeland and national security, health care and community support services, other critical infrastructure, and the general population). 
+## Priority Group - Still should be defined I think in purposes of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
+
 ## Effective Date - 
 
 ## Priority Group - Still should be defined I think in purposes of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
