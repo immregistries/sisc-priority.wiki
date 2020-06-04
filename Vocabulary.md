@@ -8,17 +8,21 @@
 *  * Expected Outcome - Describes the expected output of the process.
 
 CDC Definitions:
-## Pandemic - The worldwide spread of a new disease.
+## Pandemic - Pandemics happen when new (novel) pathogens emerges that are able to infect people easily and spread from person to person in an efficient and sustained way.
 ## Population Group - People targeted for vaccination defined by occupation, age group, or risk level. 
 ## Tier - Across categories, vaccine will be allocated and administered according to tiers where all groups designated for vaccination within a tier have equal priority for vaccination. Groups within tiers vary depending on pandemic severity. 
 ## Category - Pandemic vaccination population groups are clustered into four broad categories (homeland and national security, health care and community support services, other critical infrastructure, and the general population). 
-## Priority Group - Still should be defined I think in purposes of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
+## Priority Group - Groupings of Population Groups that are defined by a tier.
+## Severity - Once a novel pathogen is identified and is spreading from person-to-person in a sustained manner, public health officials use the Pandemic Severity Assessment Framework (PSAF) to determine the impact of the pandemic, or how “bad” the pandemic will be. There are two main factors that can be used to determine the impact of a pandemic. The first is clinical severity, or how serious is the illness associated with infection. The second factor is transmissibility, or how easily the pandemic virus spreads from person-to-person. These two factors combined are used to guide decisions about which actions CDC recommends at a given time during the pandemic and these factors are used when defining tiers.
 
-## Effective Date - 
-
-## Priority Group - Still should be defined I think in purposes of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
-## Category - CDC Definition Pandemic vaccination population groups are clustered into four broad categories (homeland and national security, health care and community support services, other critical infrastructure, and the general population). 
-These four categories together cover the entire population.. -Jason
+IIS Definitions:
+## Pandemic Event - The Pandemic Event refers to the CDC Pandemic Definition and is specific to when a vaccine is developed and approved by the FDA for distribution and administration.  IIS should be able to capture a Pandemic Event based on the Patient(Client) Level as well as the Vaccination Level.
+## Population Group - The Population Group refers to the CDC Population Group Definition and is the Population Group that the Patient(Client) that was assessed by the administering provider to be a part of based on the Pandemic Event.  IIS should be able to capture a Population Group for the Patient(Client) Level as well as the Vaccination Level. 
+## Tier - The Tier refers to the CDC Tier Definition and is the specific Tier that the highest most important Population Group the Patient(Client) that was determined to be in when assessed by the administering provider based on the Pandemic Event.  IIS should be able to capture a Tier based on the Patient(Client) Level as well as the Vaccination Level.
+## Category - The Category refers to the CDC Category Definition and is something that the IIS should not be capturing at this point in time. 
+## Priority Group - The Priority Group refers to the CDC Priority Group Definition and is something that the IIS should not be capturing at this point in time.
+## Severity - The Severity refers to the CDC Severity Definition and is something that the IIS should not be capturing at this point in time.
+## Effective Date - The Effective Date is determined to be the date the Patient(Client) was assessed by the administering provider for population group and tier for a pandemic event.  IIS should be able to capture the Effective Date based on the Patient(Client) Level as well as the Vaccination Level.
 
 ## Entity Relationship Diagram of some some sort perhaps to describe.
 
