@@ -28,7 +28,7 @@
 
 - Test Case Documentation Descriptions and Definitions - Using Flu Pandemic as an Example.
 
-Pandemic Event/Population Group/Tier Group Code Sets/Syntaxable/Management Consistent throughout all implementations
+- Pandemic Event/Population Group/Tier Group Code Sets/Syntaxable/Management Consistent throughout all implementations
 
 ### -HL7 Team - Jim/Jason/Shannon/Nathan/Jonathan
 
