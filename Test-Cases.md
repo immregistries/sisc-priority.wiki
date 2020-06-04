@@ -1,0 +1,9 @@
+* **TC 1.1** Priority group member receives vaccination – With inventory deduction
+* **TC 1.2** Priority group member receives vaccination – Without inventory deduction
+* **TC 1.3** Priority group member receives vaccination – As historical report
+* **TC 1.4** Priority group member receives vaccination – Only population group indicated
+* **TC 1.5** Priority group member receives vaccination – Only tier determined
+* **TC 2.1** Patient priority status is evaluated – Population group and tier determined
+* **TC 2.2** Patient priority status is evaluated – Only population group determined
+* **TC 2.3** Patient priority status is evaluated – Only tier determined
+* **TC 2.4** Patient priority status is evaluated – Contraindication also noted
