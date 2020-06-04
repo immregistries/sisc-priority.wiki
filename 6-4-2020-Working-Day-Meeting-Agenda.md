@@ -24,16 +24,16 @@
 
 ### -Definitions Team - Jackie/Christine/Mary
 
-###     - Individual Definitions to be reviewed and discussion and consensus on a formal definition.
+- Individual Definitions to be reviewed and discussion and consensus on a formal definition.
 
-###     - Test Case Documentation Descriptions and Definitions - Using Flu Pandemic as an Example.
+- Test Case Documentation Descriptions and Definitions - Using Flu Pandemic as an Example.
 
-###     - Pandemic Event/Population Group/Tier Group Code Sets/Syntaxable/Management Consistent throughout all implementations
+Pandemic Event/Population Group/Tier Group Code Sets/Syntaxable/Management Consistent throughout all implementations
 
 ### -HL7 Team - Jim/Jason/Shannon/Nathan/Jonathan
 
-###     - Developing HL7 2.5.1 R1.5 Guidance and Use and Technical Demonstrations
+- Developing HL7 2.5.1 R1.5 Guidance and Use and Technical Demonstrations
 
-###     - Developing and submitting LOINC Code Submission Request Documentation
+- Developing and submitting LOINC Code Submission Request Documentation
 
-###     - Pandemic Event/Population Group/Tier Group Code Sets/Syntaxable/Management Consistent throughout all implementations
+- Pandemic Event/Population Group/Tier Group Code Sets/Syntaxable/Management Consistent throughout all implementations
