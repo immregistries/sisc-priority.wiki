@@ -7,14 +7,16 @@
 *  * Description - Description of the process.
 *  * Expected Outcome - Describes the expected output of the process.
 
-Primary focus of what to capture.
-## Pandemic Event -
-## Population Group - 
-## Tier - 
-## Effective Date -
+CDC Definitions:
+## Pandemic Event - 
+## Population Group - People targeted for vaccination defined by occupation, age group, or risk level. 
+## Tier - Across categories, vaccine will be allocated and administered according to tiers where all groups designated for vaccination within a tier have equal priority for vaccination. Groups within tiers vary depending on pandemic severity. 
+## Category - Pandemic vaccination population groups are clustered into four broad categories (homeland and national security, health care and community support services, other critical infrastructure, and the general population). 
+## Effective Date - 
 
 ## Priority Group - Still should be defined I think in purposes of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
-## Category Still - Still should be defined I think in purposed of supplementing the CDC Documentation but can be excluded from what our systems are trying to capture. -Jason
+## Category - CDC Definition Pandemic vaccination population groups are clustered into four broad categories (homeland and national security, health care and community support services, other critical infrastructure, and the general population). 
+These four categories together cover the entire population.. -Jason
 
 ## Entity Relationship Diagram of some some sort perhaps to describe.
 
