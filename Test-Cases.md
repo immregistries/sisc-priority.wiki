@@ -7,3 +7,6 @@
 * **[TC 2.2](Test-Case-TC-2.2)** Patient priority status is evaluated – Only population group determined
 * **[TC 2.3](Test-Case-TC-2.3)** Patient priority status is evaluated – Only tier determined
 * **[TC 2.4](Test-Case-TC-2.4)** Patient priority status is evaluated – Contraindication also noted
+* **TC 3.1** Negative testing - Missing pandemic
+* **TC 3.2** Negative testing - Missing effective date
+* **TC 3.3** Negative testing - Missing population group and tier group
