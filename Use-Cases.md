@@ -8,10 +8,12 @@
 
 EHR/EMR/Outside system specific needs:
 
-* Patient Mass Vaccination Identification
+* Patient(Client) Level Mass Vaccination Identification
 * * Actors - Provider & Patient & Submitting System & Receiving System
 * * Description - Provider identifies what population group and/or tier the patient is in for the mass vaccination event and records that information in the submitting system. 
 * * Expected Outcome - Providers system sends the mass vaccination event information as well as the population group and/or tier the patient is in over to the IIS.
+* * General messaging guidance - Describes how to submit mass vaccination event, population groups, tier and effective date in a HL7 message.
+* * * No Vaccine Administered RXA Segment
 * * * OBX group submission
 * * * * Mass vaccination event information
 * * * * Population group information
