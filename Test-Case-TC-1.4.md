@@ -1,4 +1,3 @@
-[TC 1.4](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%201.4)
 ## Description
 Joyce Abernathy, aged 6 years, is a Children 3-18 years old with high-risk condition that lives with a first responder The clinic reports the administration of the vaccination to the immunization registry. Where Inventory is deducted.
 
@@ -13,3 +12,7 @@ Joyce Abernathy, aged 6 years, is a Children 3-18 years old with high-risk condi
 * Submitter can transmit a VXU with this information and process the ACK returned.
 ## Expectations for Receiver
 * IIS can receive the vaccination request and does not reject vaccination data because it contains priority group information.
+
+## Example HL7 Messages
+
+[Example #4](../blob/master/test%20cases/test%20case%20tc%201.4)
