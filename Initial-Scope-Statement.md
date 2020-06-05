@@ -26,3 +26,5 @@ Out of Scope Information
 •	During a Mass Vaccination Event distribution of vaccine inventory is determined on a jurisdictional basis. Guidance on distribution of vaccine during a Mass Vaccination Event has been determined out of scope by the work group. 
 
 •	During a Mass Vaccination Event many different reports can be ran by an IIS based on Mass Vaccination Event/Population Group/Tiers. Guidance on generating reports based on a Mass Vaccination Event has been determined out of scope by the workgroup. 
+
+•	
