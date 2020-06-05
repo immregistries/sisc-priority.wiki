@@ -11,6 +11,7 @@ James Good, a healthy 20 year old man, is administered an Influenza vaccination 
 * patient: James Good
 * patient phone: 406-555-6531
 * vaccination: Influenza, high dose seasonal
+* Pandemic: Pandemic 2020 - Influenza
 * Population Group: Healthy adults 19-64 years old
 * Tier: Tier 2
 * Determination Date: 05/24/2020
