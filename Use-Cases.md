@@ -18,8 +18,11 @@ EHR/EMR/Outside system specific needs:
 * * * * Tier information
 
 RXA|0|1|20200605||998^No Vaccine Administered^CVX|999||||||||||||||NA|A
+
 OBX|1|CE|TPG_PAND^Priority Group - Pandemic^99TPG|1|P2020-Flu^Pandemic 2020 - Influenza^99TPG||||||F|||20200524
+
 OBX|2|CE|TPG_POP_GRP^Priority Group - Population Group^99TPG|1|PG01^Deployed \T\ mission essential personnel^99TPG||||||F|||20200654
+
 OBX|3|CE|TPG_TIER^Priority Group - Tier^99TPG|1|T1^Tier 1^99TPG||||||F|||20200524
 
 * Patient Mass Vaccination Vaccine Administration
@@ -33,7 +36,9 @@ OBX|3|CE|TPG_TIER^Priority Group - Tier^99TPG|1|T1^Tier 1^99TPG||||||F|||2020052
 * * * * Tier information
 
 OBX|1|CE|TPG_PAND^Priority Group - Pandemic^99TPG|1|P2020-Flu^Pandemic 2020 - Influenza^99TPG||||||F|||20200524
+
 OBX|2|CE|TPG_POP_GRP^Priority Group - Population Group^99TPG|1|PG01^Deployed \T\ mission essential personnel^99TPG||||||F|||20200654
+
 OBX|3|CE|TPG_TIER^Priority Group - Tier^99TPG|1|T1^Tier 1^99TPG||||||F|||20200524
 
 * System outside of IIS wants to view mass vaccination event and/or population group and/or tier.
