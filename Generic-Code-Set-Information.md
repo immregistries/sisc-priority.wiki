@@ -2,8 +2,8 @@ Tier Code Set
 
 Generic Information
 
-| Code | Description | Code Set |
-| T# | Description of Tier | 99TPG |
+ | Code | Description | Code Set |
+ | T# | Description of Tier | 99TPG |
 
 Population Group Code Set
 
