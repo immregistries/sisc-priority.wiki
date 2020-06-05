@@ -10,12 +10,14 @@ Kevin Clever, aged 24 years, is deployed in the field and a military mobile clin
 * Population Group: Deployed & mission essential personnel
 * Tier: Tier 1
 * Determination Date: 06/04/2020
+
 ## Expectations for Submitter
 * Submitter can transmit a VXU with this information and process the ACK returned.
+
 ## Expectations for Receiver
+* IIS can receive the vaccination request and does not reject vaccination data because it contains priority group information.
+* IIS can store tier and/or population group information as it matches with configured pandemic information in their system.
 
 ## Example HL7 Messages
 
-[Example #1](../blob/master/test%20cases/test%20case%20tc%201.2)
-* IIS can receive the vaccination request and does not reject vaccination data because it contains priority group information.
-* IIS can store tier and/or population group information as it matches with configured pandemic information in their system.
+[Example #2](../blob/master/test%20cases/test%20case%20tc%201.2)
