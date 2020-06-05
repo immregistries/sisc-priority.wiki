@@ -1,12 +1,5 @@
 # Below describes definitions of terms the Workgroup will use in regards to conversations and group work.
 
-## Use Case - A use case will have a name and describe at a high level the actors and description of a process of the use case as well as the expected outcome of the process. Similar to the example format below.
-
-* Case Name - Example
-*  * Actors - Who is establishing the process or using the process.
-*  * Description - Description of the process.
-*  * Expected Outcome - Describes the expected output of the process.
-
 CDC Definitions:
 ## Pandemic - Pandemics happen when new (novel) pathogens emerges that are able to infect people easily and spread from person to person in an efficient and sustained way.
 ## Population Group - People targeted for vaccination defined by occupation, age group, or risk level. 
@@ -23,6 +16,16 @@ IIS Definitions:
 ## Priority Group - The Priority Group refers to the CDC Priority Group Definition and is something that the IIS should not be capturing at this point in time.
 ## Severity - The Severity refers to the CDC Severity Definition and is something that the IIS should not be capturing at this point in time.
 ## Effective Date - The Effective Date is determined to be the date the Patient(Client) was assessed by the administering provider for population group and tier for a pandemic event.  IIS should be able to capture the Effective Date based on the Patient(Client) Level as well as the Vaccination Level.
+
+Generic Vocabulary
+
+## Use Case - A use case will have a name and describe at a high level the actors and description of a process of the use case as well as the expected outcome of the process. Similar to the example format below.
+
+* Case Name - Example
+*  * Actors - Who is establishing the process or using the process.
+*  * Description - Description of the process.
+*  * Expected Outcome - Describes the expected output of the process.
+*  * Guidance 
 
 ## Entity Relationship Diagram of some some sort perhaps to describe.
 
