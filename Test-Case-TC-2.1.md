@@ -11,7 +11,7 @@ A large pharmacy chain is categorizing their employees in order to prepare vacci
 * Population Pharmacists & pharmacy technicians
 * Determination Date: 06/05/2020
 
-* Expectations for Submitter
+# Expectations for Submitter
 Submitter can transmit a VXU with this information and process the ACK returned.
 
 # Expectations for Receiver
