@@ -1,4 +1,4 @@
-* **TC 1.1** Priority group member receives vaccination – With inventory deduction
+* **[TC 1.1](Test-Case-TC-1.1)** Priority group member receives vaccination – With inventory deduction
 * **TC 1.2** Priority group member receives vaccination – Without inventory deduction
 * **TC 1.3** Priority group member receives vaccination – As historical report
 * **TC 1.4** Priority group member receives vaccination – Only population group indicated
