@@ -27,4 +27,4 @@ James Good, a healthy 20 year old man, is administered an Influenza vaccination 
 
 ## Example HL7 Messages
 
-[Example #1](../blob/master/test%20cases/test%20case%20tc%203.2)
+[Example #1](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%203.2.txt)
