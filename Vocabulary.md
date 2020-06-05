@@ -26,7 +26,7 @@ Generic Vocabulary
 *  * Actors - Who is establishing the process or using the process.
 *  * Description - Description of the process.
 *  * Expected Outcome - Describes the expected output of the process.
-*  * Guidance 
+*  * General messaging guidance - Describes how to submit mass vaccination event, population groups, tier and effective date in a HL7 message.
 
 ## Entity Relationship Diagram of some some sort perhaps to describe.
 
