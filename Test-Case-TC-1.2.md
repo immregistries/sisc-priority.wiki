@@ -1,13 +1,14 @@
-## Elise Wong, aged 37 years, is deployed in the field and a military mobile clinic is administering an Influenza vaccination as part of a Tier 1 campaign for a seasonal Influenza pandemic. The clinic reports the administration of the vaccination to the immunization registry where the flu inventory will be deducted.
+## Description
+Kevin Clever, aged 24 years, is deployed in the field and a military mobile clinic is administering an Influenza vaccination as part of a Tier 1 campaign for a seasonal Influenza pandemic. The clinic reports the administration of the vaccination to the immunization registry where the flu inventory IS NOT deducted.
 
 ## Data
 * patient
-* patient phone: 2000300
+* patient phone: 662-455-95220
 * vaccination
 * Pandemic: Pandemic 2020 - Influenza
 * Population Group: Deployed & mission essential personnel
 * Tier: Tier 1
-* Determination Date: 06/24/2020
+* Determination Date: 06/04/2020
 ## Expectations for Submitter
 * Submitter can transmit a VXU with this information and process the ACK returned.
 ## Expectations for Receiver
