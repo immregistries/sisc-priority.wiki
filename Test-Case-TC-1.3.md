@@ -15,3 +15,7 @@ Mastodon Johnson, aged 20 years, is deployed in the field and a military mobile 
 ## Expectations for Receiver
 * IIS can receive the vaccination request and does not reject vaccination data because it contains priority group information.
 * IIS can store tier and/or population group information as it matches with configured pandemic information in their system.
+
+## Example HL7 Messages
+
+[Example #3](../blob/master/test%20cases/test%20case%20tc%201.3)
