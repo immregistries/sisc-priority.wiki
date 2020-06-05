@@ -14,5 +14,5 @@ While preparing for an upcoming vaccination event, a large pharmacy chain receiv
 Submitter can transmit a VXU with this information and process the ACK returned.
 
 # Expectations for Receiver
-IIS can receive the patient request and does not reject the data because it contains priority group information.
+IIS can receive the patient request and does not reject the data because it contains priority group information. The IIS will update the existing patient record with the Tier information
 
