@@ -27,4 +27,4 @@ Out of Scope Information
 
 •	During a Mass Vaccination Event many different reports can be ran by an IIS based on Mass Vaccination Event/Population Group/Tiers. Guidance on generating reports based on a Mass Vaccination Event has been determined out of scope by the workgroup. 
 
-•	
+•	Determining the individual's specific population group(s) and the tier(s) is assessed by the provider who could administer the vaccine and is important for the provider to assess the individual at the highest tier if they fall into multiple population groups. This guidance has been determined out of scope for the workgroup.
