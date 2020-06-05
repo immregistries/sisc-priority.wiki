@@ -7,7 +7,7 @@ While preparing for an upcoming vaccination event, a large pharmacy chain receiv
 # Data
 * patient: Michael Smith
 * patient phone: 662-455-8888
-* Tier: 1
+* Tier: Tier 1
 * Determination Date: 06/05/2020
 
 # Expectations for Submitter
