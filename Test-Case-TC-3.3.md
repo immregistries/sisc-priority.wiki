@@ -8,8 +8,8 @@ Adam Choe, a 20 year old male public health worker, is administered an Influenza
 
 ## Data
 
-* patient: James Good
-* patient phone: 406-555-6531
+* patient: Adam Choe
+* patient phone: 406-555-9095
 * vaccination: Influenza, high dose seasonal
 * Pandemic: Pandemic 2020 - Influenza
 * Determination Date: 05/24/2020
