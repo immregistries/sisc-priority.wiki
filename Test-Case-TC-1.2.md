@@ -1,3 +1,4 @@
+[TC 1.2](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%201.2)
 ## Description
 Kevin Clever, aged 24 years, is deployed in the field and a military mobile clinic is administering an Influenza vaccination as part of a Tier 1 campaign for a seasonal Influenza pandemic. The clinic reports the administration of the vaccination to the immunization registry where the flu inventory IS NOT deducted.
 
