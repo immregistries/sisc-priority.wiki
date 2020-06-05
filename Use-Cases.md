@@ -4,6 +4,7 @@
 *  * Actors - Who is establishing the process or using the process.
 *  * Description - Description of the process.
 *  * Expected Outcome - Describes the expected output of the process.
+*  * General messaging guidance - Describes how to submit mass vaccination event, population groups, tier and effective date in a HL7 message.
 
 EHR/EMR/Outside system specific needs:
 
@@ -11,12 +12,18 @@ EHR/EMR/Outside system specific needs:
 * * Actors - Provider & Patient & Submitting System & Receiving System
 * * Description - Provider identifies what population group and/or tier the patient is in for the mass vaccination event and records that information in the submitting system. 
 * * Expected Outcome - Providers system sends the mass vaccination event information as well as the population group and/or tier the patient is in over to the IIS.
-
+*  * General messaging guidance - 
 
 * Patient Mass Vaccination Vaccine Administration
 * * Actors - Provider & Patient & Submitting System & Receiving System
 * * Description - Provider identifies what population group and/or tier the patient is in for the mass vaccination event and records that information in the submitting system.  Patient is identified as being in the population group and/or tier that is being vaccinated currently.  Patient receives the vaccine available for the mass vaccination event. 
 * * Expected Outcome - Providers system sends the mass vaccination event information as well as the population group and/or tier the patient is in over to the IIS as well as the vaccine information that was administered to the patient.
+* * General messaging guidance - Describes how to submit mass vaccination event, population groups, tier and effective date in a HL7 message.
+* * OBX group submission
+* * Mass vaccination event information
+Population group information
+Tier information
+
 
 * System outside of IIS wants to view mass vaccination event and/or population group and/or tier.
 * * Actors - Provider & IIS 
