@@ -7,7 +7,6 @@ A large pharmacy chain is categorizing their employees in order to prepare vacci
 # Data
 * patient: Michael Smith
 * patient phone: 662-455-8888
-* Pandemic: Pandemic Pandemic 2020 - COVID
 * Population Pharmacists & pharmacy technicians
 * Determination Date: 06/05/2020
 
