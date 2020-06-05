@@ -1,4 +1,3 @@
-[TC 1.5](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%201.5)
 ## Description
 Mary St. John, aged 69 years,  Influenza vaccination as part of a Tier 1 campaign for a seasonal Influenza pandemic. The clinic reports the administration of the vaccination to the immunization registry.
 
@@ -14,3 +13,7 @@ Mary St. John, aged 69 years,  Influenza vaccination as part of a Tier 1 campaig
 * Submitter can transmit a VXU with this information and process the ACK returned.
 ## Expectations for Receiver
 * IIS can store tier information as it matches with configured pandemic information in their system.
+
+## Example HL7 Messages
+
+[Example #5](../blob/master/test%20cases/test%20case%20tc%201.5)
