@@ -19,10 +19,14 @@ EHR/EMR/Outside system specific needs:
 * * Description - Provider identifies what population group and/or tier the patient is in for the mass vaccination event and records that information in the submitting system.  Patient is identified as being in the population group and/or tier that is being vaccinated currently.  Patient receives the vaccine available for the mass vaccination event. 
 * * Expected Outcome - Providers system sends the mass vaccination event information as well as the population group and/or tier the patient is in over to the IIS as well as the vaccine information that was administered to the patient.
 * * General messaging guidance - Describes how to submit mass vaccination event, population groups, tier and effective date in a HL7 message.
-* * OBX group submission
-* * Mass vaccination event information
-Population group information
-Tier information
+* * * OBX group submission
+* * * * Mass vaccination event information
+* * * * Population group information
+* * * * Tier information
+
+OBX|1|CE|TPG_PAND^Priority Group - Pandemic^99TPG|1|P2020-Flu^Pandemic 2020 - Influenza^99TPG||||||F|||20200524
+OBX|2|CE|TPG_POP_GRP^Priority Group - Population Group^99TPG|1|PG01^Deployed \T\ mission essential personnel^99TPG||||||F|||20200654
+OBX|3|CE|TPG_TIER^Priority Group - Tier^99TPG|1|T1^Tier 1^99TPG||||||F|||20200524
 
 
 * System outside of IIS wants to view mass vaccination event and/or population group and/or tier.
