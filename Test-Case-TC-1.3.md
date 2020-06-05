@@ -1,3 +1,4 @@
+[TC 1.3](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%201.3)
 ## Description
 Mastodon Johnson, aged 20 years, is deployed in the field and a military mobile clinic is administering a historical Influenza vaccination as part of a Tier 1 campaign for a seasonal Influenza pandemic. The clinic reports the administration of the vaccination to the immunization registry.
 
