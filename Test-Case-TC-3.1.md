@@ -1,6 +1,6 @@
 ## Negative Test Case
 
-VXU with immuniztion is sent with population group and tier. The pandemic is omitted.
+VXU with immunization is sent with population group and tier. The pandemic is omitted.
 
 ## Description
 
@@ -9,7 +9,7 @@ June Sun, a 30 year old woman who lives with an infant, is administering an Infl
 ## Data
 
 * patient: June Sun
-* patient phone: 406-555-374
+* patient phone: 406-555-3741
 * vaccination: Influenza, high dose seasonal
 * Population Group: Household contacts of infants
 * Tier: Tier 2
