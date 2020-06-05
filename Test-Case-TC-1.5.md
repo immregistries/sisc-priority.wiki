@@ -1,3 +1,4 @@
+[TC 1.5](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%201.5)
 ## Description
 Mary St. John, aged 69 years,  Influenza vaccination as part of a Tier 1 campaign for a seasonal Influenza pandemic. The clinic reports the administration of the vaccination to the immunization registry.
 
