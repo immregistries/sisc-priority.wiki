@@ -1,4 +1,3 @@
-[TC 1.1](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%201.1)
 ## Description
 
 Elise Wong, aged 37 years, is deployed in the field and and a military mobile clinic is administering an Influenza vaccination as part of a Tier 1 campaign for a seasonal Influenza pandemic. The clinic reports the administration of the vaccination to the immunization registry where the flu inventory will be deducted. 
