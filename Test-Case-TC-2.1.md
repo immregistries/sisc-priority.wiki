@@ -7,7 +7,7 @@ Andrea Glover is a Health care provider in long-term care facility. As an employ
 # Data
 * patient: Andrea Glover
 * patient phone: 323-455-8832
-* Pandemic: Pandemic 2020 - Influenza
+* Pandemic: Pandemic 2020 - COVID
 * Population Group: Health care providers in long-term care facilities
 * Tier: Tier 1
 * Determination Date: 06/05/2020
