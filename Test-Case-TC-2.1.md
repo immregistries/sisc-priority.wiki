@@ -17,3 +17,6 @@ Submitter can transmit a VXU with this information and process the ACK returned.
 
 # Expectations for Receiver
 IIS can receive the patient request and does not reject the data because it contains population group and tier information.
+
+# Example HL7 Messages
+[Example 1](test cases/test case tc 2.1)
