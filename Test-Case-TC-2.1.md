@@ -21,3 +21,5 @@ IIS can receive the patient request and does not reject the data because it cont
 # Example HL7 Messages
 
 [Example A](../blob/master/test%20cases/tc2.1a.hl7.txt)
+
+[Example B](../blob/master/test%20cases/tc2.1b.hl7.txt)
