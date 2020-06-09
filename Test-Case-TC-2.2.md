@@ -19,3 +19,5 @@ IIS can receive the patient request and does not reject the data because it cont
 # Example 
 
 [Example A](../blob/master/test%20cases/tc2.2a.hl7.txt)
+
+[Example B](../blob/master/test%20cases/tc2.2b.hl7.txt)
