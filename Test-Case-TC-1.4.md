@@ -15,4 +15,4 @@ Joyce Abernathy, aged 6 years, is a Children 3-18 years old with high-risk condi
 
 ## Example HL7 Messages
 
-[Example #4](../blob/master/test%20cases/test%20case%20tc%201.4)
+[Example A](../blob/master/test%20cases/tc1.4a.hl7.txt)
