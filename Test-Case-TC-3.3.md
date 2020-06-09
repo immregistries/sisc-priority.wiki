@@ -25,4 +25,5 @@ Adam Choe, a 20 year old male public health worker, is administered an Influenza
 * IIS can return an error for missing population group and tier. 
 
 ## Example HL7 Messages
-[Example #1](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%203.3.txt)
+
+[Example A](../blob/master/test%20cases/tc3.3a.hl7.txt)
