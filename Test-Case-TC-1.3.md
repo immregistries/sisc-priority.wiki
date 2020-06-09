@@ -17,4 +17,4 @@ Mastodon Johnson, aged 20 years, is deployed in the field and a military mobile 
 
 ## Example HL7 Messages
 
-[Example #3](../blob/master/test%20cases/test%20case%20tc%201.3)
+[Example A](../blob/master/test%20cases/tc1.3a.hl7.txt)
