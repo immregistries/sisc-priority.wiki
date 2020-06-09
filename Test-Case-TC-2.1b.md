@@ -23,4 +23,5 @@ Submitter can transmit a VXU with this information and process the ACK returned.
 IIS can receive the patient request and does not reject the data because it contains population group and tier information.
 
 # Example HL7 Messages
-[Example #1](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%202.1b.txt)
+
+[Example B](../blob/master/test%20cases/tc2.1b.hl7.txt)
