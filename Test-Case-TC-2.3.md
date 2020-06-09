@@ -16,3 +16,8 @@ Submitter can transmit a VXU with this information and process the ACK returned.
 # Expectations for Receiver
 IIS can receive the patient request and does not reject the data because it contains priority group information. The IIS will update the existing patient record with the Tier information
 
+# Example 
+
+[Example A](../blob/master/test%20cases/tc2.3a.hl7.txt)
+
+[Example B](../blob/master/test%20cases/tc2.3b.hl7.txt)
