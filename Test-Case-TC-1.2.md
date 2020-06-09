@@ -19,4 +19,4 @@ Kevin Clever, aged 24 years, is deployed in the field and a military mobile clin
 
 ## Example HL7 Messages
 
-[Example #2](../blob/master/test%20cases/test%20case%20tc%201.2)
+[Example A](../blob/master/test%20cases/tc1.2a.hl7.txt)
