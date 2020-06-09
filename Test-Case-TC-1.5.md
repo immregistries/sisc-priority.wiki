@@ -16,4 +16,6 @@ Mary St. John, aged 69 years,  Influenza vaccination as part of a Tier 1 campaig
 
 ## Example HL7 Messages
 
-[Example #5](../blob/master/test%20cases/test%20case%20tc%201.5)
+[Example A](../blob/master/test%20cases/tc1.5a.hl7.txt)
+
+[Example B](../blob/master/test%20cases/tc1.5b.hl7.txt)
