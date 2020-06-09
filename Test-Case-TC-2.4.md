@@ -5,7 +5,7 @@ Patient priority status is evaluated – Contraindication also noted
 While preparing for an upcoming vaccination event, a large pharmacy chain receives had their staff fill out assessment forms. It was discovered that during this time, one of their pharmacists Mary Smith was allergic to eggs. The pharmacy chain records this information into their system which interfaces with the IIS.
 
 # Data
-pat* ient: Mary Smith
+* patient: Mary Smith
 * patient phone: 662-455-8888
 * Pandemic: Pandemic 2020 - COVID
 * Population Group: Pharmacists & pharmacy technicians
