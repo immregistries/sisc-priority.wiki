@@ -15,3 +15,7 @@ Submitter can transmit a VXU with this information and process the ACK returned.
 
 # Expectations for Receiver
 IIS can receive the patient request and does not reject the data because it contains priority group information.
+
+# Example 
+
+[Example A](../blob/master/test%20cases/tc2.2a.hl7.txt)
