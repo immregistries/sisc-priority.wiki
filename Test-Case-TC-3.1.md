@@ -27,4 +27,4 @@ June Sun, a 30 year old woman who lives with an infant, is administering an Infl
 
 ## Example HL7 Messages
 
-[Example #1](https://github.com/immregistries/sisc-priority/blob/master/test%20cases/test%20case%20tc%203.1.txt)
+[Example A](../blob/master/test%20cases/tc3.1a.hl7.txt)
