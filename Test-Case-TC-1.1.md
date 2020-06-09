@@ -24,4 +24,4 @@ Elise Wong, aged 37 years, is deployed in the field and and a military mobile cl
 
 ## Example HL7 Messages
 
-[Example #1](../blob/master/test%20cases/test%20case%20tc%201.1)
+[Example A](../blob/master/test%20cases/tc1.1.hl7.txt)
